@@ -6,7 +6,7 @@ Portfolio de développeur logiciel junior, avec une étude de cas commune à Com
 
 ## Commander’s Forge — produit
 
-Application Flutter pour organiser des armées de figurines, composer des escouades et réutiliser des fiches d’unités. Elle réunit coûts, statistiques et options dans un même espace.
+Application Flutter destinée à la création et à la configuration de systèmes de jeu de figurines. Les captures montrent la sélection des règles et l’éditeur de profils de la version actuelle.
 
 <img src="forge-capture-02.png" alt="Accueil de Commander’s Forge" width="270"> <img src="forge-ruleset.png" alt="Éditeur de règles et de profils" width="270">
 
