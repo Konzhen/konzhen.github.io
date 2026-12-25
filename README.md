@@ -6,7 +6,11 @@ Portfolio de développeur logiciel junior, avec une étude de cas commune à Com
 
 ## Commander’s Forge — produit
 
-Commander’s Forge est une application mobile qui permet de regrouper, d’organiser et de présenter les données de jeux de plateau de manière ludique, intuitive et esthétique. Pensée pour s’adapter à une grande diversité de systèmes de jeu, elle offre à l’utilisateur une grande liberté de personnalisation, tant dans la structure de ses données que dans leur présentation.
+Commander’s Forge est une application mobile qui permet de regrouper, d’organiser et de présenter les données de jeux de plateau de manière ludique, intuitive et esthétique. Pensée pour s’adapter à différents systèmes, elle offre à l’utilisateur une grande liberté de personnalisation, tant dans la structure de ses données que dans leur présentation.
+
+- Bibliothèque de fiches d’unités
+- Organisation structurelle et esthétique des données
+- Interface conçue pour être instinctive et accessible
 
 <img src="forge-capture-02.png" alt="Accueil de Commander’s Forge" width="270"> <img src="forge-ruleset.png" alt="Éditeur de règles et de profils" width="270">
 
