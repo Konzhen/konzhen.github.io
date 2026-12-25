@@ -8,7 +8,7 @@ Portfolio de développeur logiciel junior, avec une étude de cas commune à Com
 
 Application Flutter pour organiser des armées de figurines, composer des escouades et réutiliser des fiches d’unités. Elle réunit coûts, statistiques et options dans un même espace.
 
-![Bibliothèque de fiches d’unités de Commander’s Forge](commanders-forge.jpg)
+<img src="forge-capture-02.png" alt="Accueil de Commander’s Forge" width="270"> <img src="forge-ruleset.png" alt="Éditeur de règles et de profils" width="270">
 
 ## Forge Core Engine — architecture
 
@@ -28,4 +28,5 @@ Cette étude de cas sera enrichie avec les explications de Jonathan sur les prob
 ## Projets École 42
 
 [Minishell](https://github.com/Konzhen/minishell) · [FT_IRC](https://github.com/Konzhen/FT_IRC) · [Cub3D](https://github.com/Konzhen/Cub3d) · [CPP](https://github.com/Konzhen/CPP) · [Philosophers](https://github.com/Konzhen/philosophers) · [Transcendence](https://github.com/Konzhen/ft_transcendence)
+
 
