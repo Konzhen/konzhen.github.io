@@ -14,6 +14,8 @@ Commander’s Forge est une application mobile qui permet de regrouper, d’orga
 
 <img src="forge-capture-02.png" alt="Accueil de Commander’s Forge" width="270"> <img src="forge-ruleset.png" alt="Éditeur de règles et de profils" width="270">
 
+Au départ, Commander’s Forge était une application indépendante. Au fil du développement, j’ai réfléchi à la création d’une bibliothèque réutilisable, que j’ai appelée [Forge Core Engine](#forge-core-engine--architecture). L’objectif était de séparer les responsabilités entre l’application et le moteur.
+
 ## Forge Core Engine — architecture
 
 Fondation Flutter réutilisable conçue pour découpler les données, les blocs d’interface, le thème et le stockage des workflows de l’application hôte. Les décisions architecturales et leurs compromis sont présentés sur le portfolio.
