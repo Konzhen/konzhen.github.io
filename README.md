@@ -43,7 +43,7 @@ Je réduis volontairement le nombre de paramètres exposés par rapport aux widg
 
 #### Des éléments visuels imbriquables
 
-Le moteur propose ses propres widgets graphiques : cadres, bannières, boutons et effets visuels. Ils peuvent être imbriqués dans les blocs et layouts pour composer rapidement des interfaces mobiles, sans reconstruire chaque élément de décor.
+Le moteur propose ses propres widgets graphiques : cadres, bannières, boutons et effets visuels. Ils peuvent être imbriqués dans les blocs et layouts pour composer rapidement des interfaces mobiles, sans reconstruire chaque élément de décor. Pour les cartes, les assets sont organisés en quatre catégories : `background`, `accent`, `border` et `shape`.
 
 **Intérêt :** L’apparence se construit par assemblage de composants réutilisables.
 
