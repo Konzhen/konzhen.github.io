@@ -1,8 +1,8 @@
-# Portfolio — Jonathan B.
+# Portfolio — Jonathan Butte
 
 Portfolio de développeur logiciel junior, avec une étude de cas commune à Commander’s Forge et Forge Core Engine. Les sources privées des deux projets ne sont pas incluses.
 
-[Voir le portfolio](https://konzhen.github.io/)
+**[Voir le site du portfolio](https://konzhen.github.io/)**
 
 ## Commander’s Forge — produit
 
